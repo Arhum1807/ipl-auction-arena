@@ -9,7 +9,7 @@ export class RealtimeClient {
     if(this.socket&&(this.socket.readyState===WebSocket.OPEN||this.socket.readyState===WebSocket.CONNECTING))return;
     this.closed=false;this.onConnection(this.retry?'reconnecting':'connecting');this.socket=new WebSocket(this.url);
     this.socket.onopen=()=>{this.retry=0;this.onConnection('connected');const pending=[...this.pending];this.pending=[];pending.forEach(command=>this.send(command));};
-    this.socket.onmessage=e=>{try{const message=JSON.parse(e.data) as ServerMessage;if('snapshot' in message&&message.snapshot.revision<this.revision)return;if('snapshot' in message)this.revision=message.snapshot.revision;this.listeners.forEach(listener=>listener(message));}catch{this.listeners.forEach(listener=>listener({type:'error',code:'INVALID_MESSAGE',message:'Received an invalid server message.'}));}};
+    this.socket.onmessage=e=>{try{const message=JSON.parse(e.data) as ServerMessage;if('snapshot' in message&&(message.type==='room.created'||message.type==='room.joined'||message.type==='room.resumed'))this.revision=message.snapshot.revision;if('snapshot' in message&&message.snapshot.revision<this.revision)return;if('snapshot' in message)this.revision=message.snapshot.revision;this.listeners.forEach(listener=>listener(message));}catch{this.listeners.forEach(listener=>listener({type:'error',code:'INVALID_MESSAGE',message:'Received an invalid server message.'}));}};
     this.socket.onclose=()=>{this.socket=null;if(!this.closed){this.onConnection('disconnected');const delay=Math.min(5000,500*Math.pow(2,this.retry++));window.setTimeout(()=>this.connect(),delay);}};
     this.socket.onerror=()=>this.onConnection('disconnected');
   }
