@@ -1,0 +1,6000 @@
+{
+  "manifest": {
+    "competition": "IPL",
+    "season": 2026,
+    "datasetVersion": "official-ipl-2026-auction-v1",
+    "sourceProvider": "Official IPL website",
+    "sourceUrl": "https://www.iplt20.com/auction/2026",
+    "apiSources": [
+      "https://www.iplt20.com/api/bff/auction/2026/sold",
+      "https://www.iplt20.com/api/bff/auction/2026/unsold"
+    ],
+    "retrievedAt": "2026-11-28",
+    "verified": true,
+    "retentionVerified": false,
+    "recordCount": 540,
+    "retainedPoolCount": 171,
+    "photoCount": 16,
+    "notes": "Sold and unsold records come from the official IPL auction API. The marquee retained pool is included for Mega Auction set presentation. Ratings are gameplay estimates where the source does not publish ratings."
+  },
+  "teams": [
+    {
+      "id": "CSK",
+      "name": "Chennai Super Kings",
+      "shortName": "CSK",
+      "color": "#f5c542"
+    },
+    {
+      "id": "DC",
+      "name": "Delhi Capitals",
+      "shortName": "DC",
+      "color": "#4d8dff"
+    },
+    {
+      "id": "GT",
+      "name": "Gujarat Titans",
+      "shortName": "GT",
+      "color": "#8c91a8"
+    },
+    {
+      "id": "KKR",
+      "name": "Kolkata Knight Riders",
+      "shortName": "KKR",
+      "color": "#ad74ff"
+    },
+    {
+      "id": "LSG",
+      "name": "Lucknow Super Giants",
+      "shortName": "LSG",
+      "color": "#31b6c9"
+    },
+    {
+      "id": "MI",
+      "name": "Mumbai Indians",
+      "shortName": "MI",
+      "color": "#4b9cff"
+    },
+    {
+      "id": "PBKS",
+      "name": "Punjab Kings",
+      "shortName": "PBKS",
+      "color": "#f15a67"
+    },
+    {
+      "id": "RR",
+      "name": "Rajasthan Royals",
+      "shortName": "RR",
+      "color": "#ff79b0"
+    },
+    {
+      "id": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "shortName": "RCB",
+      "color": "#ef5b67"
+    },
+    {
+      "id": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "shortName": "SRH",
+      "color": "#ff9848"
+    }
+  ],
+  "players": [
+    {
+      "id": "ipl26-tanmay-agarwal",
+      "name": "Tanmay Agarwal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jikku-bright",
+      "name": "Jikku Bright",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-yash-dicholkar",
+      "name": "Yash Dicholkar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rakibul-hasan",
+      "name": "Rakibul Hasan",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-traveen-mathew",
+      "name": "Traveen Mathew",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-naman-pushpak",
+      "name": "Naman Pushpak",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-izaz-sawariya",
+      "name": "Izaz Sawariya",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-roshan-wagshare",
+      "name": "Roshan Wagshare",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-r-s-ambrish",
+      "name": "R.S Ambrish",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-macneil-noronha",
+      "name": "Macneil Noronha",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-r-rajkumar",
+      "name": "R Rajkumar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ninad-rathva",
+      "name": "Ninad Rathva",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sunny-sandhu",
+      "name": "Sunny Sandhu",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shivalik-sharma",
+      "name": "Shivalik Sharma",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-siddharth-yadav",
+      "name": "Siddharth Yadav",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-r-sonu-yadav",
+      "name": "R.Sonu Yadav",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-waseem-khanday",
+      "name": "Waseem Khanday",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-atif-mushtaq",
+      "name": "Atif Mushtaq",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-atal-rai",
+      "name": "Atal Rai",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-c-rakshann-readdi",
+      "name": "C.Rakshann Readdi",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-manish-reddy",
+      "name": "Manish Reddy",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nishanth-saranu",
+      "name": "Nishanth Saranu",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-deependra-singh",
+      "name": "Deependra Singh",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rajat-verma",
+      "name": "Rajat Verma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rohit-yadav",
+      "name": "Rohit Yadav",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-emanjot-chahal",
+      "name": "Emanjot Chahal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shubhang-hegde",
+      "name": "Shubhang Hegde",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bal-krishna",
+      "name": "Bal Krishna",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-khilan-patel",
+      "name": "Khilan Patel",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-delano-potgieter",
+      "name": "Delano Potgieter",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-hardik-raj",
+      "name": "Hardik Raj",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-parth-rekhade",
+      "name": "Parth Rekhade",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tiaan-van-vuuren",
+      "name": "Tiaan Van Vuuren",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shreevatsha-acharya",
+      "name": "Shreevatsha Acharya",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sadek-hussain",
+      "name": "Sadek Hussain",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shubham-kapse",
+      "name": "Shubham Kapse",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-aaqib-khan",
+      "name": "Aaqib Khan",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sabir-khan",
+      "name": "Sabir Khan",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bayanda-majola",
+      "name": "Bayanda Majola",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-srihari-nair",
+      "name": "Srihari Nair",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-aman-shekhawat",
+      "name": "Aman Shekhawat",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-himanshu-bisht",
+      "name": "Himanshu Bisht",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shreyan-chakraborty",
+      "name": "Shreyan Chakraborty",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mayank-gusain",
+      "name": "Mayank Gusain",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-akash-pugazhanthi",
+      "name": "Akash Pugazhanthi",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abhimanyusingh-rajput",
+      "name": "Abhimanyusingh Rajput",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shubham-rana",
+      "name": "Shubham Rana",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-arpit-rana",
+      "name": "Arpit Rana",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-maramreddy-reddy",
+      "name": "Maramreddy Reddy",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sagar-solanki",
+      "name": "Sagar Solanki",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-aryaman-singh-dhaliwal",
+      "name": "Aryaman Singh Dhaliwal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vishal-mandwal",
+      "name": "Vishal Mandwal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-arfaz-mohammad",
+      "name": "Arfaz Mohammad",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-hemang-patel",
+      "name": "Hemang Patel",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mridul-surroch",
+      "name": "Mridul Surroch",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-anuj-thakral",
+      "name": "Anuj Thakral",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-parth-vats",
+      "name": "Parth Vats",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-lalit-yadav",
+      "name": "Lalit Yadav",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nitin-sai-yadav",
+      "name": "Nitin Sai Yadav",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-krish-bhagat",
+      "name": "Krish Bhagat",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-prerit-dutta",
+      "name": "Prerit Dutta",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sammar-gajjar",
+      "name": "Sammar Gajjar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nasir-lone",
+      "name": "Nasir Lone",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ishan-mulchandani",
+      "name": "Ishan Mulchandani",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-akhil-scaria",
+      "name": "Akhil Scaria",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-muhammed-sharafuddeen",
+      "name": "Muhammed Sharafuddeen",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-k-ajay-singh",
+      "name": "K.Ajay Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ritik-tada",
+      "name": "Ritik Tada",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-luckyrajsinh-vaghela",
+      "name": "Luckyrajsinh Vaghela",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mohamed-ali",
+      "name": "Mohamed Ali",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-madhav-bajaj",
+      "name": "Madhav Bajaj",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-akshu-bajwa",
+      "name": "Akshu Bajwa",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-varun-raj-singh-bisht",
+      "name": "Varun Raj Singh Bisht",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rishabh-chauhan",
+      "name": "Rishabh Chauhan",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dian-forrester",
+      "name": "Dian Forrester",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dhurmil-matkar",
+      "name": "Dhurmil Matkar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shiva-singh",
+      "name": "Shiva Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-parikshit-valsangkar",
+      "name": "Parikshit Valsangkar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mani-sankar-mura-singh",
+      "name": "Mani Sankar Mura Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-virandeep-singh",
+      "name": "Virandeep Singh",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-chama-milind",
+      "name": "Chama Milind",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-k-l-shrijith",
+      "name": "K.L. Shrijith",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-swastik-chikara",
+      "name": "Swastik Chikara",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rahul-raj-namala",
+      "name": "Rahul Raj Namala",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-virat-singh",
+      "name": "Virat Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abhimanyu-easwaran",
+      "name": "Abhimanyu Easwaran",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tripuresh-singh",
+      "name": "Tripuresh Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rajesh-mohanty",
+      "name": "Rajesh Mohanty",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-swastik-samal",
+      "name": "Swastik Samal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-saransh-jain",
+      "name": "Saransh Jain",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sooraj-sangaraju",
+      "name": "Sooraj Sangaraju",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-aarya-desai",
+      "name": "Aarya Desai",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/aarya-desai-1353014"
+    },
+    {
+      "id": "ipl26-yash-dhull",
+      "name": "Yash Dhull",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/yash-dhull-1292498"
+    },
+    {
+      "id": "ipl26-abhinav-manohar",
+      "name": "Abhinav Manohar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 74,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/399200/399248.2.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/abhinav-manohar-778963"
+    },
+    {
+      "id": "ipl26-anmolpreet-singh",
+      "name": "Anmolpreet Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 71,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/anmolpreet-singh-851261"
+    },
+    {
+      "id": "ipl26-atharva-taide",
+      "name": "Atharva Taide",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 73,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/358000/358044.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/atharva-taide-1125958"
+    },
+    {
+      "id": "ipl26-abhinav-tejrana",
+      "name": "Abhinav Tejrana",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 69,
+      "capped": false,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/abhinav-tejrana-1507113"
+    },
+    {
+      "id": "ipl26-tanush-kotian",
+      "name": "Tanush Kotian",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kamlesh-nagarkoti",
+      "name": "Kamlesh Nagarkoti",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vijay-shankar",
+      "name": "Vijay Shankar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sanvir-singh",
+      "name": "Sanvir Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-edhen-tom",
+      "name": "Edhen Tom",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ruchit-ahir",
+      "name": "Ruchit Ahir",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vansh-bedi",
+      "name": "Vansh Bedi",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tushar-raheja",
+      "name": "Tushar Raheja",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-raj-limbani",
+      "name": "Raj Limbani",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-akash-madhwal",
+      "name": "Akash Madhwal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-simarjeet-singh",
+      "name": "Simarjeet Singh",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shivam-shukla",
+      "name": "Shivam Shukla",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kumar-kartikeya-singh",
+      "name": "Kumar Kartikeya Singh",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-wahidullah-zadran",
+      "name": "Wahidullah Zadran",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ankit-kumar",
+      "name": "Ankit Kumar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rohan-kunnummal",
+      "name": "Rohan Kunnummal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-pukhraj-mann",
+      "name": "Pukhraj Mann",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-salman-nizar",
+      "name": "Salman Nizar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-manan-vohra",
+      "name": "Manan Vohra",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-yuvraj-chaudhary",
+      "name": "Yuvraj Chaudhary",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-darshan-nalkande",
+      "name": "Darshan Nalkande",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sairaj-patil",
+      "name": "Sairaj Patil",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-suyash-prabhudessai",
+      "name": "Suyash Prabhudessai",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-harsh-tyagi",
+      "name": "Harsh Tyagi",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ricky-bhui",
+      "name": "Ricky Bhui",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rahul-buddhi",
+      "name": "Rahul Buddhi",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-saurav-chuahan",
+      "name": "Saurav Chuahan",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-yashvardhan-dalal",
+      "name": "Yashvardhan Dalal",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abhishek-pathak",
+      "name": "Abhishek Pathak",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kunal-rathore",
+      "name": "Kunal Rathore",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vidwath-kaverappa",
+      "name": "Vidwath Kaverappa",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vijay-kumar",
+      "name": "Vijay Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vidyadhar-patil",
+      "name": "Vidyadhar Patil",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-pv-satyanarayana-raju",
+      "name": "PV.Satyanarayana Raju",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-murugan-ashwin",
+      "name": "Murugan Ashwin",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tejas-baroka",
+      "name": "Tejas Baroka",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-k-c-cariappa",
+      "name": "K.C. Cariappa",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kartik-chadha",
+      "name": "Kartik Chadha",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mohit-rathee",
+      "name": "Mohit Rathee",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-himanshu-sharma",
+      "name": "Himanshu Sharma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bailapudi-yeswanth",
+      "name": "Bailapudi Yeswanth",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kunal-chandela",
+      "name": "Kunal Chandela",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ayush-doseja",
+      "name": "Ayush Doseja",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-qamran-iqbal",
+      "name": "Qamran Iqbal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-m-dheeraj-kumar",
+      "name": "M.Dheeraj Kumar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bhanu-pania",
+      "name": "Bhanu Pania",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-arsh-kabir-ranga",
+      "name": "Arsh Kabir Ranga",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-adarsh-singh",
+      "name": "Adarsh Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-manoj-bhandage",
+      "name": "Manoj Bhandage",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mayank-dagar",
+      "name": "Mayank Dagar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-raghav-goyal",
+      "name": "Raghav Goyal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-manvanth-kumar",
+      "name": "Manvanth Kumar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abid-mushtaq",
+      "name": "Abid Mushtaq",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-atit-sheth",
+      "name": "Atit Sheth",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-hritik-shokeen",
+      "name": "Hritik Shokeen",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jagadeesha-suchith",
+      "name": "Jagadeesha Suchith",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tanay-thyagarajann",
+      "name": "Tanay Thyagarajann",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-connor-esterhuizen",
+      "name": "Connor Esterhuizen",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ajitesh-guruswamy",
+      "name": "Ajitesh Guruswamy",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-siddharth-joon",
+      "name": "Siddharth Joon",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bipin-saurabh",
+      "name": "Bipin Saurabh",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vishnu-solanki",
+      "name": "Vishnu Solanki",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-hardik-tamore",
+      "name": "Hardik Tamore",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sayan-ghosh",
+      "name": "Sayan Ghosh",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-money-grewal",
+      "name": "Money Grewal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-arpit-guleria",
+      "name": "Arpit Guleria",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sunil-kumar",
+      "name": "Sunil Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tristan-luus",
+      "name": "Tristan Luus",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-divesh-sharma",
+      "name": "Divesh Sharma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abhilash-shetty",
+      "name": "Abhilash Shetty",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-irfan-umair",
+      "name": "Irfan Umair",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kuldip-yadav",
+      "name": "Kuldip Yadav",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-manan-bhardwaj",
+      "name": "Manan Bhardwaj",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shreyas-chavan",
+      "name": "Shreyas Chavan",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-parikshit-dhanak",
+      "name": "Parikshit Dhanak",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-chintal-gandhi",
+      "name": "Chintal Gandhi",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dharmendrasinh-jadeja",
+      "name": "Dharmendrasinh Jadeja",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-saumy-pandey",
+      "name": "Saumy Pandey",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jhathavedh-subramanyan",
+      "name": "Jhathavedh Subramanyan",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sachin-dhas",
+      "name": "Sachin Dhas",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-miles-hammond",
+      "name": "Miles Hammond",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ahammed-imran",
+      "name": "Ahammed Imran",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vishvarajsinh-jadeja",
+      "name": "Vishvarajsinh Jadeja",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ayaz-khan",
+      "name": "Ayaz Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-daniel-lategan",
+      "name": "Daniel Lategan",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-siddhant-rana",
+      "name": "Siddhant Rana",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-aaron-varghese",
+      "name": "Aaron Varghese",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-abdul-bazith",
+      "name": "Abdul Bazith",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-karan-lal",
+      "name": "Karan Lal",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shams-mulani",
+      "name": "Shams Mulani",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ripal-patel",
+      "name": "Ripal Patel",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-prince-rai",
+      "name": "Prince Rai",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-vivrant-sharma",
+      "name": "Vivrant Sharma",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-utkarsh-singh",
+      "name": "Utkarsh Singh",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ayush-vartak",
+      "name": "Ayush Vartak",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sanjay-yadav",
+      "name": "Sanjay Yadav",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sayed-irfan-aftab",
+      "name": "Sayed Irfan Aftab",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-esakkimuthu-ayyakutti",
+      "name": "Esakkimuthu Ayyakutti",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-pankaj-jaswal",
+      "name": "Pankaj Jaswal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kulwant-khejroliya",
+      "name": "Kulwant Khejroliya",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ravi-kumar",
+      "name": "Ravi Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rajan-kumar",
+      "name": "Rajan Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-safvan-patel",
+      "name": "Safvan Patel",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ishan-porel",
+      "name": "Ishan Porel",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-purav-agarwal",
+      "name": "Purav Agarwal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rajvardhan-hangargekar",
+      "name": "Rajvardhan Hangargekar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nikhil-chaudhary",
+      "name": "Nikhil Chaudhary",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-arab-gul",
+      "name": "Arab Gul",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tom-moores",
+      "name": "Tom Moores",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jalaj-saxena",
+      "name": "Jalaj Saxena",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shubham-agrawal",
+      "name": "Shubham Agrawal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-k-m-asif",
+      "name": "K.M Asif",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.4,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-karn-sharma",
+      "name": "Karn Sharma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-joe-clarke",
+      "name": "Joe Clarke",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mahipal-lomror",
+      "name": "Mahipal Lomror",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-matthew-potts",
+      "name": "Matthew Potts",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-deepak-hooda",
+      "name": "Deepak Hooda",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 77,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/deepak-hooda-497121"
+    },
+    {
+      "id": "ipl26-k-s-bharat",
+      "name": "K.S. Bharat",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mayank-agarawal",
+      "name": "Mayank Agarawal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sediqullah-atal",
+      "name": "Sediqullah Atal",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ackeem-auguste",
+      "name": "Ackeem Auguste",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tim-robinson",
+      "name": "Tim Robinson",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dasun-shanaka",
+      "name": "Dasun Shanaka",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-benjamin-mcdermott",
+      "name": "Benjamin McDermott",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kusal-mendis",
+      "name": "Kusal Mendis",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-chetan-sakariya",
+      "name": "Chetan Sakariya",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-qais-ahmad",
+      "name": "Qais Ahmad",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rishad-hossain",
+      "name": "Rishad Hossain",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-viyaskanth-vijayakanth",
+      "name": "Viyaskanth Vijayakanth",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rehan-ahmed",
+      "name": "Rehan Ahmed",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-bevon-john-jacobs",
+      "name": "Bevon-John Jacobs",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-taskin-ahmed",
+      "name": "Taskin Ahmed",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-richard-gleeson",
+      "name": "Richard Gleeson",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-shamar-joseph",
+      "name": "Shamar Joseph",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-navdeep-saini",
+      "name": "Navdeep Saini",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-muhammad-abbas",
+      "name": "Muhammad Abbas",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-george-garton",
+      "name": "George Garton",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nathan-smith",
+      "name": "Nathan Smith",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dunith-wellalage",
+      "name": "Dunith Wellalage",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tanzim-hasan-sakib",
+      "name": "Tanzim Hasan Sakib",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-nahid-rana",
+      "name": "Nahid Rana",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sandeep-warrier",
+      "name": "Sandeep Warrier",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-wesley-agar",
+      "name": "Wesley Agar",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-binura-fernando",
+      "name": "Binura Fernando",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-md-shoriful-islam",
+      "name": "Md Shoriful Islam",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-joshua-little",
+      "name": "Joshua Little",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-obed-mccoy",
+      "name": "Obed McCoy",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-billy-stanlake",
+      "name": "Billy Stanlake",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-eathan-bosch",
+      "name": "Eathan Bosch",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-chris-green",
+      "name": "Chris Green",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-blessing-muzarabani",
+      "name": "Blessing Muzarabani",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-charith-asalanka",
+      "name": "Charith Asalanka",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-gulbadin-naib",
+      "name": "Gulbadin Naib",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-george-linde",
+      "name": "George Linde",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-mohammad-waqar-salamkheil",
+      "name": "Mohammad Waqar Salamkheil",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jonny-bairstow",
+      "name": "Jonny Bairstow",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 86,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/383100/383157.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/jonny-bairstow-297433"
+    },
+    {
+      "id": "ipl26-wiaan-mulder",
+      "name": "Wiaan Mulder",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 79,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/322000/322086.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/wiaan-mulder-698189"
+    },
+    {
+      "id": "ipl26-joshua-tongue",
+      "name": "Joshua Tongue",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-dwaine-pretorius",
+      "name": "Dwaine Pretorius",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-william-sutherland",
+      "name": "William Sutherland",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kusal-perera",
+      "name": "Kusal Perera",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-daniel-sams",
+      "name": "Daniel Sams",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-reeza-hendricks",
+      "name": "Reeza Hendricks",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-fazalhaq-farooqi",
+      "name": "Fazalhaq Farooqi",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 79,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/fazalhaq-farooqi-974175"
+    },
+    {
+      "id": "ipl26-olly-stone",
+      "name": "Olly Stone",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.25,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-beau-webster",
+      "name": "Beau Webster",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.25,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-roston-chase",
+      "name": "Roston Chase",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.25,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kyle-mayers",
+      "name": "Kyle Mayers",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.25,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-kyle-verreynne",
+      "name": "Kyle Verreynne",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.25,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-ben-sears",
+      "name": "Ben Sears",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-rahmanullah-gurbaz",
+      "name": "Rahmanullah Gurbaz",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 83,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/rahmanullah-gurbaz-974087"
+    },
+    {
+      "id": "ipl26-spencer-johnson",
+      "name": "Spencer Johnson",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 80,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/390900/390920.2.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/spencer-johnson-1123718"
+    },
+    {
+      "id": "ipl26-saqib-mahmood",
+      "name": "Saqib Mahmood",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-umesh-yadav",
+      "name": "Umesh Yadav",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-riley-meredith",
+      "name": "Riley Meredith",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jhye-richardson",
+      "name": "Jhye Richardson",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jason-behrendorff",
+      "name": "Jason Behrendorff",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-michael-bracewell",
+      "name": "Michael Bracewell",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-liam-dawson",
+      "name": "Liam Dawson",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-naveen-ul-haq",
+      "name": "Naveen Ul Haq",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-alzarri-joseph",
+      "name": "Alzarri Joseph",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-daniel-lawrence",
+      "name": "Daniel Lawrence",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-tom-curran",
+      "name": "Tom Curran",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-william-orourke",
+      "name": "William Orourke",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-devon-conway",
+      "name": "Devon Conway",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 85,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/383100/383148.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/devon-conway-379140"
+    },
+    {
+      "id": "ipl26-gus-atkinson",
+      "name": "Gus Atkinson",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 81,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/387400/387416.6.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/gus-atkinson-1039481"
+    },
+    {
+      "id": "ipl26-jamie-smith",
+      "name": "Jamie Smith",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 82,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/387300/387328.5.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/jamie-smith-1096092"
+    },
+    {
+      "id": "ipl26-gerald-coetzee",
+      "name": "Gerald Coetzee",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 82,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/348500/348579.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/gerald-coetzee-596010"
+    },
+    {
+      "id": "ipl26-mujeeb-rahman",
+      "name": "Mujeeb Rahman",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-maheesh-theekshana",
+      "name": "Maheesh Theekshana",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 84,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "profileUrl": "https://www.cricinfo.com/cricketers/maheesh-theekshana-1138316"
+    },
+    {
+      "id": "ipl26-steve-smith",
+      "name": "Steve Smith",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-sean-abbott",
+      "name": "Sean Abbott",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-jake-fraser-mcgurk",
+      "name": "Jake Fraser-McGurk",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 85,
+      "capped": true,
+      "auctionStatus": "unsold",
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/387500/387523.6.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/jake-fraser-mcgurk-1168049"
+    },
+    {
+      "id": "ipl26-shai-hope",
+      "name": "Shai Hope",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-daryl-mitchell",
+      "name": "Daryl Mitchell",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "unsold"
+    },
+    {
+      "id": "ipl26-cameron-green",
+      "name": "Cameron Green",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 91,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 2520,
+      "profileUrl": "https://www.cricinfo.com/cricketers/cameron-green-1076713"
+    },
+    {
+      "id": "ipl26-matheesha-pathirana",
+      "name": "Matheesha Pathirana",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 89,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 1800,
+      "profileUrl": "https://www.cricinfo.com/cricketers/matheesha-pathirana-1194795"
+    },
+    {
+      "id": "ipl26-prashant-veer",
+      "name": "Prashant Veer",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 91,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 1420
+    },
+    {
+      "id": "ipl26-kartik-sharma",
+      "name": "Kartik Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 91,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 1420
+    },
+    {
+      "id": "ipl26-liam-livingstone",
+      "name": "Liam Livingstone",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 90,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 1300,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/383100/383152.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/liam-livingstone-403902"
+    },
+    {
+      "id": "ipl26-mustafizur-rahman",
+      "name": "Mustafizur Rahman",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 84,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 920
+    },
+    {
+      "id": "ipl26-josh-inglis",
+      "name": "Josh Inglis",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 83,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 860
+    },
+    {
+      "id": "ipl26-auqib-dar",
+      "name": "Auqib Dar",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 83,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 840
+    },
+    {
+      "id": "ipl26-ravi-bishnoi",
+      "name": "Ravi Bishnoi",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 85,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 720,
+      "profileUrl": "https://www.cricinfo.com/cricketers/ravi-bishnoi-1175441"
+    },
+    {
+      "id": "ipl26-jason-holder",
+      "name": "Jason Holder",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 80,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2879",
+        "name": "Gujarat Titans",
+        "shortName": "GT"
+      },
+      "soldPriceLakh": 700
+    },
+    {
+      "id": "ipl26-venkatesh-iyer",
+      "name": "Venkatesh Iyer",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 84,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 700,
+      "profileUrl": "https://www.cricinfo.com/cricketers/venkatesh-iyer-851403"
+    },
+    {
+      "id": "ipl26-mangesh-yadav",
+      "name": "Mangesh Yadav",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 78,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 520
+    },
+    {
+      "id": "ipl26-rahul-chahar",
+      "name": "Rahul Chahar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 82,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 520,
+      "profileUrl": "https://www.cricinfo.com/cricketers/rahul-chahar-1064812"
+    },
+    {
+      "id": "ipl26-ben-dwarshuis",
+      "name": "Ben Dwarshuis",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 77,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2040",
+        "name": "Punjab Kings",
+        "shortName": "PBKS"
+      },
+      "soldPriceLakh": 440
+    },
+    {
+      "id": "ipl26-pathum-nissanka",
+      "name": "Pathum Nissanka",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 76,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 400
+    },
+    {
+      "id": "ipl26-cooper-connolly",
+      "name": "Cooper Connolly",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 74,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2040",
+        "name": "Punjab Kings",
+        "shortName": "PBKS"
+      },
+      "soldPriceLakh": 300
+    },
+    {
+      "id": "ipl26-tejasvi-singh",
+      "name": "Tejasvi Singh",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 74,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 300
+    },
+    {
+      "id": "ipl26-jack-edwards",
+      "name": "Jack Edwards",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.5,
+      "rating": 74,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 300
+    },
+    {
+      "id": "ipl26-mukul-choudhary",
+      "name": "Mukul Choudhary",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 74,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 260
+    },
+    {
+      "id": "ipl26-adam-milne",
+      "name": "Adam Milne",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 74,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 240
+    },
+    {
+      "id": "ipl26-akshat-raghuwanshi",
+      "name": "Akshat Raghuwanshi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 73,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 220
+    },
+    {
+      "id": "ipl26-anrich-nortje",
+      "name": "Anrich Nortje",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 85,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 200,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/322000/322080.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/anrich-nortje-481979"
+    },
+    {
+      "id": "ipl26-matt-henry",
+      "name": "Matt Henry",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 83,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 200,
+      "profileUrl": "https://www.cricinfo.com/cricketers/matt-henry-506612"
+    },
+    {
+      "id": "ipl26-akeal-hosein",
+      "name": "Akeal Hosein",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 82,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 200,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/423400/423409.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/akeal-hosein-530812"
+    },
+    {
+      "id": "ipl26-kyle-jamieson",
+      "name": "Kyle Jamieson",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 73,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 200
+    },
+    {
+      "id": "ipl26-lungisani-ngidi",
+      "name": "Lungisani Ngidi",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 73,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 200
+    },
+    {
+      "id": "ipl26-ben-duckett",
+      "name": "Ben Duckett",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 83,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 200,
+      "profileUrl": "https://www.cricinfo.com/cricketers/ben-duckett-521637"
+    },
+    {
+      "id": "ipl26-david-miller",
+      "name": "David Miller",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 86,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 200,
+      "profileUrl": "https://www.cricinfo.com/cricketers/david-miller-321777"
+    },
+    {
+      "id": "ipl26-tom-banton",
+      "name": "Tom Banton",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 73,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2879",
+        "name": "Gujarat Titans",
+        "shortName": "GT"
+      },
+      "soldPriceLakh": 200
+    },
+    {
+      "id": "ipl26-rachin-ravindra",
+      "name": "Rachin Ravindra",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 86,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 200,
+      "profileUrl": "https://www.cricinfo.com/cricketers/rachin-ravindra-959767"
+    },
+    {
+      "id": "ipl26-finn-allen",
+      "name": "Finn Allen",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 84,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 200,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/383100/383164.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/finn-allen-959759"
+    },
+    {
+      "id": "ipl26-wanindu-hasaranga",
+      "name": "Wanindu Hasaranga",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 87,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 200,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/322900/322946.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/wanindu-hasaranga-784379"
+    },
+    {
+      "id": "ipl26-jacob-duffy",
+      "name": "Jacob Duffy",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 78,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 200,
+      "profileUrl": "https://www.cricinfo.com/cricketers/jacob-duffy-547766"
+    },
+    {
+      "id": "ipl26-matthew-short",
+      "name": "Matthew Short",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 150
+    },
+    {
+      "id": "ipl26-tim-seifert",
+      "name": "Tim Seifert",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 150
+    },
+    {
+      "id": "ipl26-salil-arora",
+      "name": "Salil Arora",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 150
+    },
+    {
+      "id": "ipl26-akash-deep",
+      "name": "Akash Deep",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 80,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 100,
+      "profileUrl": "https://www.cricinfo.com/cricketers/akash-deep-1176959"
+    },
+    {
+      "id": "ipl26-naman-tiwari",
+      "name": "Naman Tiwari",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2880",
+        "name": "Lucknow Super Giants",
+        "shortName": "LSG"
+      },
+      "soldPriceLakh": 100
+    },
+    {
+      "id": "ipl26-quinton-de-kock",
+      "name": "Quinton De Kock",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 1.0,
+      "rating": 87,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1854",
+        "name": "Mumbai Indians",
+        "shortName": "MI"
+      },
+      "soldPriceLakh": 100,
+      "photoUrl": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/316600/316668.1.png",
+      "profileUrl": "https://www.cricinfo.com/cricketers/quinton-de-kock-379143"
+    },
+    {
+      "id": "ipl26-ravi-singh",
+      "name": "Ravi Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 71,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 95
+    },
+    {
+      "id": "ipl26-ashok-sharma",
+      "name": "Ashok Sharma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2879",
+        "name": "Gujarat Titans",
+        "shortName": "GT"
+      },
+      "soldPriceLakh": 90
+    },
+    {
+      "id": "ipl26-sushant-mishra",
+      "name": "Sushant Mishra",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 71,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 90
+    },
+    {
+      "id": "ipl26-zak-foulkes",
+      "name": "Zak Foulkes",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 75
+    },
+    {
+      "id": "ipl26-rahul-tripathi",
+      "name": "Rahul Tripathi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 75
+    },
+    {
+      "id": "ipl26-shivam-mavi",
+      "name": "Shivam Mavi",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 75,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 75,
+      "profileUrl": "https://www.cricinfo.com/cricketers/shivam-mavi-1079848"
+    },
+    {
+      "id": "ipl26-prithvi-shaw",
+      "name": "Prithvi Shaw",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 79,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 75,
+      "profileUrl": "https://www.cricinfo.com/cricketers/prithvi-shaw-1070168"
+    },
+    {
+      "id": "ipl26-kuldeep-sen",
+      "name": "Kuldeep Sen",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 75
+    },
+    {
+      "id": "ipl26-jordan-cox",
+      "name": "Jordan Cox",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 75
+    },
+    {
+      "id": "ipl26-sarfaraz-khan",
+      "name": "Sarfaraz Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 80,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 75,
+      "profileUrl": "https://www.cricinfo.com/cricketers/sarfaraz-khan-642525"
+    },
+    {
+      "id": "ipl26-luke-wood",
+      "name": "Luke Wood",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 0.75,
+      "rating": 71,
+      "capped": true,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2879",
+        "name": "Gujarat Titans",
+        "shortName": "GT"
+      },
+      "soldPriceLakh": 75
+    },
+    {
+      "id": "ipl26-aman-khan",
+      "name": "Aman Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 71,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1622",
+        "name": "Chennai Super Kings",
+        "shortName": "CSK"
+      },
+      "soldPriceLakh": 40
+    },
+    {
+      "id": "ipl26-vicky-ostwal",
+      "name": "Vicky Ostwal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-satvik-deswal",
+      "name": "Satvik Deswal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-krains-fuletra",
+      "name": "Krains Fuletra",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-praful-hinge",
+      "name": "Praful Hinge",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-amit-kumar",
+      "name": "Amit Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-onkar-tarmale",
+      "name": "Onkar Tarmale",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-daksh-kamra",
+      "name": "Daksh Kamra",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-prashant-solanki",
+      "name": "Prashant Solanki",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-sarthak-ranjan",
+      "name": "Sarthak Ranjan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-kartik-tyagi",
+      "name": "Kartik Tyagi",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1873",
+        "name": "Kolkata Knight Riders",
+        "shortName": "KKR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-prithviraj-yarra",
+      "name": "Prithviraj Yarra",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2879",
+        "name": "Gujarat Titans",
+        "shortName": "GT"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-sakib-hussain",
+      "name": "Sakib Hussain",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-mayank-rawat",
+      "name": "Mayank Rawat",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1854",
+        "name": "Mumbai Indians",
+        "shortName": "MI"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-atharva-ankolekar",
+      "name": "Atharva Ankolekar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1854",
+        "name": "Mumbai Indians",
+        "shortName": "MI"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-mohammad-izhar",
+      "name": "Mohammad Izhar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1854",
+        "name": "Mumbai Indians",
+        "shortName": "MI"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-danish-malewar",
+      "name": "Danish Malewar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1854",
+        "name": "Mumbai Indians",
+        "shortName": "MI"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-vishal-nishad",
+      "name": "Vishal Nishad",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2040",
+        "name": "Punjab Kings",
+        "shortName": "PBKS"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-pravin-dubey",
+      "name": "Pravin Dubey",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2040",
+        "name": "Punjab Kings",
+        "shortName": "PBKS"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-sahil-parakh",
+      "name": "Sahil Parakh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1396",
+        "name": "Delhi Capitals",
+        "shortName": "DC"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-brijesh-sharma",
+      "name": "Brijesh Sharma",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-aman-rao-perala",
+      "name": "Aman Rao Perala",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-vignesh-puthur",
+      "name": "Vignesh Puthur",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-yash-raj-punja",
+      "name": "Yash Raj Punja",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1558",
+        "name": "Rajasthan Royals",
+        "shortName": "RR"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-shivang-kumar",
+      "name": "Shivang Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "1153",
+        "name": "Sunrisers Hyderabad",
+        "shortName": "SRH"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-kanishk-chouhan",
+      "name": "Kanishk Chouhan",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-vihaan-malhotra",
+      "name": "Vihaan Malhotra",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 70,
+      "capped": false,
+      "auctionStatus": "sold",
+      "auctionTeam": {
+        "id": "2138",
+        "name": "Royal Challengers Bengaluru",
+        "shortName": "RCB"
+      },
+      "soldPriceLakh": 30
+    },
+    {
+      "id": "ipl26-aiden-markram",
+      "name": "Aiden Markram",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-arshdeep-singh",
+      "name": "Arshdeep Singh",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-axar-patel",
+      "name": "Axar Patel",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-bhuvneshwar-kumar",
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-hardik-pandya",
+      "name": "Hardik Pandya",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-heinrich-klaasen",
+      "name": "Heinrich Klaasen",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ishan-kishan",
+      "name": "Ishan Kishan",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jasprit-bumrah",
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jofra-archer",
+      "name": "Jofra Archer",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-josh-hazlewood",
+      "name": "Josh Hazlewood",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kagiso-rabada",
+      "name": "Kagiso Rabada",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kl-rahul",
+      "name": "KL Rahul",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kuldeep-yadav",
+      "name": "Kuldeep Yadav",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-lockie-ferguson",
+      "name": "Lockie Ferguson",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-marco-jansen",
+      "name": "Marco Jansen",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-marcus-stoinis",
+      "name": "Marcus Stoinis",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mitchell-marsh",
+      "name": "Mitchell Marsh",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mitchell-starc",
+      "name": "Mitchell Starc",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mohammad-shami",
+      "name": "Mohammad Shami",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mohammad-siraj",
+      "name": "Mohammad Siraj",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ms-dhoni",
+      "name": "MS Dhoni",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nicholas-pooran",
+      "name": "Nicholas Pooran",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-noor-ahmad",
+      "name": "Noor Ahmad",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-pat-cummins",
+      "name": "Pat Cummins",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-phil-salt",
+      "name": "Phil Salt",
+      "role": "Wicketkeeper",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rashid-khan",
+      "name": "Rashid Khan",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ravindra-jadeja",
+      "name": "Ravindra Jadeja",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rinku-singh",
+      "name": "Rinku Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rishabh-pant",
+      "name": "Rishabh Pant",
+      "role": "Wicketkeeper",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rohit-sharma",
+      "name": "Rohit Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ruturaj-gaikwad",
+      "name": "Ruturaj Gaikwad",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sam-curran",
+      "name": "Sam Curran",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shimron-hetmyer",
+      "name": "Shimron Hetmyer",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shivam-dube",
+      "name": "Shivam Dube",
+      "role": "All-rounder",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shreyas-iyer",
+      "name": "Shreyas Iyer",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shubman-gill",
+      "name": "Shubman Gill",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sunil-narine",
+      "name": "Sunil Narine",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-suryakumar-yadav",
+      "name": "Suryakumar Yadav",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-tim-david",
+      "name": "Tim David",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-travis-head",
+      "name": "Travis Head",
+      "role": "Batter",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-trent-boult",
+      "name": "Trent Boult",
+      "role": "Bowler",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-varun-chakravarthy",
+      "name": "Varun Chakravarthy",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-virat-kohli",
+      "name": "Virat Kohli",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-will-jacks",
+      "name": "Will Jacks",
+      "role": "All-rounder",
+      "nationality": "Overseas",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-yashasvi-jaiswal",
+      "name": "Yashasvi Jaiswal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-yuzvendra-chahal",
+      "name": "Yuzvendra Chahal",
+      "role": "Bowler",
+      "nationality": "Indian",
+      "basePrice": 2.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-abhishek-sharma",
+      "name": "Abhishek Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-avesh-khan",
+      "name": "Avesh Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-azmatullah-omarzai",
+      "name": "Azmatullah Omarzai",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-deepak-chahar",
+      "name": "Deepak Chahar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-dhruv-jurel",
+      "name": "Dhruv Jurel",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-glenn-phillips",
+      "name": "Glenn Phillips",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-harshal-patel",
+      "name": "Harshal Patel",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-khaleel-ahmed",
+      "name": "Khaleel Ahmed",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-krunal-pandya",
+      "name": "Krunal Pandya",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mayank-yadav",
+      "name": "Mayank Yadav",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mitchell-santner",
+      "name": "Mitchell Santner",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-prasidh-krishna",
+      "name": "Prasidh Krishna",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rajat-patidar",
+      "name": "Rajat Patidar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-riyan-parag",
+      "name": "Riyan Parag",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-romario-shepherd",
+      "name": "Romario Shepherd",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rovman-powell",
+      "name": "Rovman Powell",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sai-sudharsan",
+      "name": "Sai Sudharsan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shardul-thakur",
+      "name": "Shardul Thakur",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sherfane-rutherford",
+      "name": "Sherfane Rutherford",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-t-natarajan",
+      "name": "T. Natarajan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-tilak-varma",
+      "name": "Tilak Varma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-tristan-stubbs",
+      "name": "Tristan Stubbs",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-washington-sundar",
+      "name": "Washington Sundar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 1.0,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-allah-ghazanfar",
+      "name": "Allah Ghazanfar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-brydon-carse",
+      "name": "Brydon Carse",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-corbin-bosch",
+      "name": "Corbin Bosch",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-dewald-brevis",
+      "name": "Dewald Brevis",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-dushmantha-chameera",
+      "name": "Dushmantha Chameera",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jacob-bethell",
+      "name": "Jacob Bethell",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jamie-overton",
+      "name": "Jamie Overton",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jaydev-unadkat",
+      "name": "Jaydev Unadkat",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kamindu-mendis",
+      "name": "Kamindu Mendis",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-matthew-breetzke",
+      "name": "Matthew Breetzke",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mitchell-owen",
+      "name": "Mitchell Owen",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mukesh-kumar",
+      "name": "Mukesh Kumar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nandre-burger",
+      "name": "Nandre Burger",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nathan-ellis",
+      "name": "Nathan Ellis",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nitish-rana",
+      "name": "Nitish Rana",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nuwan-thushara",
+      "name": "Nuwan Thushara",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rahul-tewatia",
+      "name": "Rahul Tewatia",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ryan-rickelton",
+      "name": "Ryan Rickelton",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-xavier-bartlett",
+      "name": "Xavier Bartlett",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.75,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ajinkya-rahane",
+      "name": "Ajinkya Rahane",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-devdutt-padikkal",
+      "name": "Devdutt Padikkal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-harshit-rana",
+      "name": "Harshit Rana",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ishant-sharma",
+      "name": "Ishant Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jayant-yadav",
+      "name": "Jayant Yadav",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-jitesh-sharma",
+      "name": "Jitesh Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-karun-nair",
+      "name": "Karun Nair",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-manish-pandey",
+      "name": "Manish Pandey",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nitish-kumar-reddy",
+      "name": "Nitish Kumar Reddy",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-r-sai-kishore",
+      "name": "R. Sai Kishore",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sandeep-sharma",
+      "name": "Sandeep Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shahbaz-ahmed",
+      "name": "Shahbaz Ahmed",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shahrukh-khan",
+      "name": "Shahrukh Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-tushar-deshpande",
+      "name": "Tushar Deshpande",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-umran-malik",
+      "name": "Umran Malik",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-yash-dayal",
+      "name": "Yash Dayal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.5,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-abdul-samad",
+      "name": "Abdul Samad",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-abhinandan-singh",
+      "name": "Abhinandan Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-abhishek-porel",
+      "name": "Abhishek Porel",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ajay-mandal",
+      "name": "Ajay Mandal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-akash-singh",
+      "name": "Akash Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-angkrish-raghuvanshi",
+      "name": "Angkrish Raghuvanshi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-aniket-verma",
+      "name": "Aniket Verma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-anshul-kamboj",
+      "name": "Anshul Kamboj",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-anuj-rawat",
+      "name": "Anuj Rawat",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-anukul-roy",
+      "name": "Anukul Roy",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-arjun-tendulkar",
+      "name": "Arjun Tendulkar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-arshin-kulkarni",
+      "name": "Arshin Kulkarni",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ashutosh-sharma",
+      "name": "Ashutosh Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ashwani-kumar",
+      "name": "Ashwani Kumar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ayush-badoni",
+      "name": "Ayush Badoni",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ayush-mhatre",
+      "name": "Ayush Mhatre",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-digvesh-rathi",
+      "name": "Digvesh Rathi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-donovan-ferreira",
+      "name": "Donovan Ferreira",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-eshan-malinga",
+      "name": "Eshan Malinga",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-gurjapneet-singh",
+      "name": "Gurjapneet Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-gurnoor-brar",
+      "name": "Gurnoor Brar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-harnoor-pannu",
+      "name": "Harnoor Pannu",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-harpreet-brar",
+      "name": "Harpreet Brar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-harsh-dubey",
+      "name": "Harsh Dubey",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-himmat-singh",
+      "name": "Himmat Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kumar-kushagra",
+      "name": "Kumar Kushagra",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-kwena-maphaka",
+      "name": "Kwena Maphaka",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-lhuan-dre-pretorious",
+      "name": "Lhuan-Dre Pretorious",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-m-siddharth",
+      "name": "M. Siddharth",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-madhav-tiwari",
+      "name": "Madhav Tiwari",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-manav-suthar",
+      "name": "Manav Suthar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mayank-markande",
+      "name": "Mayank Markande",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mohd-arshad-khan",
+      "name": "Mohd. Arshad Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mohsin-khan",
+      "name": "Mohsin Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-mukesh-choudhary",
+      "name": "Mukesh Choudhary",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-musheer-khan",
+      "name": "Musheer Khan",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-naman-dhir",
+      "name": "Naman Dhir",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nehal-wadhera",
+      "name": "Nehal Wadhera",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-nishant-sindhu",
+      "name": "Nishant Sindhu",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-prabhsimran-singh",
+      "name": "Prabhsimran Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-prince-yadav",
+      "name": "Prince Yadav",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-priyansh-arya",
+      "name": "Priyansh Arya",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-pyla-avinash",
+      "name": "Pyla Avinash",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-raghu-sharma",
+      "name": "Raghu Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-raj-angad-bawa",
+      "name": "Raj Angad Bawa",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ramakrishna-ghosh",
+      "name": "Ramakrishna Ghosh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-ramandeep-singh",
+      "name": "Ramandeep Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-rasikh-salam",
+      "name": "Rasikh Salam",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-robin-minz",
+      "name": "Robin Minz",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-sameer-rizvi",
+      "name": "Sameer Rizvi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shashank-singh",
+      "name": "Shashank Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shreyas-gopal",
+      "name": "Shreyas Gopal",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-shubham-dubey",
+      "name": "Shubham Dubey",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-smaran-ravichandaran",
+      "name": "Smaran Ravichandaran",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-suryansh-shedge",
+      "name": "Suryansh Shedge",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-suyash-sharma",
+      "name": "Suyash Sharma",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-swapnil-singh",
+      "name": "Swapnil Singh",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-tripurana-vijay",
+      "name": "Tripurana Vijay",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-urvil-patel",
+      "name": "Urvil Patel",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-vaibhav-arora",
+      "name": "Vaibhav Arora",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-vaibhav-suryavanshi",
+      "name": "Vaibhav Suryavanshi",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-vipraj-nigam",
+      "name": "Vipraj Nigam",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-vishnu-vinod",
+      "name": "Vishnu Vinod",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-vyshak-vijaykumar",
+      "name": "Vyshak Vijaykumar",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-yash-thakur",
+      "name": "Yash Thakur",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-yudhvir-charak",
+      "name": "Yudhvir Charak",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    },
+    {
+      "id": "ipl26-zeeshan-ansari",
+      "name": "Zeeshan Ansari",
+      "role": "Batter",
+      "nationality": "Indian",
+      "basePrice": 0.3,
+      "rating": 72,
+      "capped": true,
+      "auctionStatus": "retained"
+    }
+  ]
+}
